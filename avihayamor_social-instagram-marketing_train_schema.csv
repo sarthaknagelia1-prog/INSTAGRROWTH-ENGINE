@@ -1,0 +1,13 @@
+column,dtype,missing_values,missing_percent
+business_type,str,0,0.0
+brand_voice,str,0,0.0
+brand_palette,str,0,0.0
+platform,str,0,0.0
+format,str,0,0.0
+occasion,str,0,0.0
+caption,str,0,0.0
+hashtags,str,0,0.0
+cta,str,0,0.0
+image_prompt,str,0,0.0
+image_path,str,0,0.0
+has_image,bool,0,0.0
